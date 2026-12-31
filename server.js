@@ -12,7 +12,7 @@ const cardModels = [
   { id: 2, name: 'Premium', type: 'Gold' },
   { id: 3, name: 'Business', type: 'Corporate' },
   { id: 4, name: 'Enterprise ', type: 'SCN' },
-  { id: 4, name: 'INT ', type: 'ANK' }
+  { id: 4, name: 'INT', type: 'ANK' }
 ];
 
 function createServer() {
