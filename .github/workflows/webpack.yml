@@ -26,4 +26,7 @@ jobs:
       run: |
         npm install
         npx
+    - name: "Restart PM2"
+      run: |
+        sudo /usr/local/bin/restart-pm2.sh
 
