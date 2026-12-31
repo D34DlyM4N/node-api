@@ -26,6 +26,4 @@ jobs:
       run: |
         npm install
         npx
-    - name: "Restart PM2"
-      run: |
-         pm2 restart 0
+
