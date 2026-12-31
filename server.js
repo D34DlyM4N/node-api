@@ -10,7 +10,7 @@ const fruits = [
 const cardModels = [
   { id: 1, name: 'Classic', type: 'Standard' },
   { id: 2, name: 'Premium', type: 'Gold' },
-  { id: 3, name: 'Business', type: 'Corporate' }},
+  { id: 3, name: 'Business', type: 'Corporate' },
   { id: 4, name: 'Enterprise ', type: 'SCN' }
 ];
 
